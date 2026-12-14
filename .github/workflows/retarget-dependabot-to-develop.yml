@@ -7,7 +7,7 @@ on:
 
 jobs:
   retarget-pull-request:
-    runs-on: ubuntu-latest
+    runs-on: athelas-rops-4c8g
     if: ${{ github.actor == 'dependabot[bot]' }}
     permissions:
       pull-requests: write
